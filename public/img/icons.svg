@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<symbol id="logo" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#08786d" stroke="none"/><path d="M9 29Q22 22 17 16T26 7" stroke="white" stroke-width="5"/><circle cx="29" cy="27" r="7" fill="#ffca65" stroke="none"/><path d="m25 27 3 3 5-6" stroke="#103943"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3ZM8 10V6a4 4 0 0 1 8 0v4"/></symbol>
+<symbol id="error" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8 8 8 8m0-8-8 8"/></symbol>
+<symbol id="route" viewBox="0 0 24 24"><path d="M3 19h12a4 4 0 0 0 0-8H9a3 3 0 0 1 0-6h11m-4-3 4 3-4 3"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m7 12 4 4 6-8"/></symbol></svg>
