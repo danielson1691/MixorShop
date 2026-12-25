@@ -71,7 +71,7 @@ details p{margin-top:0}
 .dark img{width:62%;justify-self:center;transform:rotate(-6deg);box-shadow:0 18px 40px #001820;border:1px solid #ffffff25}
 .dark .label{color:#97ecda}
 .dark p{color:#dbefed;max-width:490px}
-.dark .btn{display:flex}
+.dark .btn{display:flex;width:fit-content}
 strong{display:block;font-size:22px;margin:20px 0}
 .delivery{font-size:14px}
 #legal{flex-wrap:wrap;gap:16px 32px;padding:36px 0;font-size:13px;color:#dcece8}

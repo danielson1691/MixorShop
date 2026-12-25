@@ -4,5 +4,5 @@ Lokalnie uruchom `python3 -m http.server 3000 --directory public`. W Netlify po�
 
 ## Uruchomienie sprzedaży
 1. W Naffy utwórz produkt cyfrowy, ustaw cenę w PLN i skonfiguruj automatyczne udostępnianie PDF po opłaceniu. Pełny plik wgraj tylko na platformę sprzedażową.
-2. W public/oferta.js wklej adres koszyka w pole koszyk. Wpisz cenę liczbowo z kropką dziesiętną, sposób dostawy zgodny z ustawieniami platformy, dane sprzedawcy, kontakt oraz trzy pełne linki HTTPS do dokumentów. Wszystkie pola są publiczne. Nie wpisuj kluczy ani haseł.
-3. Po uzupełnieniu wszystkich pól przyciski Kup teraz kierują do koszyka. Sprawdź cenę, dokumenty, poprawność adresu i dostarczenie pliku w trybie testowym platformy przed rozpoczęciem sprzedaży. Strona sama nie sprawdza działania usług zewnętrznych.
+2. Cena i adresy odnośników oznaczonych data-buy znajdują się w public/index.html. Przy zmianie oferty zaktualizuj wszystkie trzy linki i cenę zgodnie z Naffy.
+3. W public/oferta.js uzupełnij sposób dostawy, sprzedawcę, kontakt i adresy HTTPS dokumentów. Linki zakupowe są aktywne niezależnie od tych pól. Sprawdź dostarczenie PDF w Naffy.

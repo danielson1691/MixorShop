@@ -41,17 +41,9 @@ document.querySelectorAll('.close').forEach(button => button.onclick = () => but
 function secure(link) {
   try { return new URL(link).protocol === 'https:'; } catch { return false; }
 }
-const priced = Number.isFinite(oferta.cenaPLN) && oferta.cenaPLN > 0;
-const ready = priced && oferta.sprzedawca && oferta.kontakt && oferta.dostawa &&
-  [oferta.koszyk, oferta.regulamin, oferta.prywatnosc, oferta.prawaKonsumenta].every(secure);
-$('#price').textContent = priced ? oferta.cenaPLN.toLocaleString('pl-PL',{style:'currency',currency:'PLN'}) : 'Cena w zł · do uzupełnienia';
 document.querySelectorAll('.delivery').forEach(el => {
-  el.textContent = ready ? oferta.dostawa : 'Wersja demonstracyjna. Sprzedaż jest wyłączona. Sposób dostarczenia PDF po płatności wymaga potwierdzenia.';
+  el.textContent = oferta.dostawa || 'Zakup odbywa się w Naffy. Przed płatnością sprawdź warunki dostępu do pliku PDF na stronie oferty.';
 });
-document.querySelectorAll('#buy, a[href="#oferta"]').forEach(button => {
-  if (ready) button.onclick = e => { e.preventDefault(); location.assign(oferta.koszyk); };
-});
-if (!ready) $('#buy').onclick = () => $('#demo').showModal();
 for (const [key,label] of Object.entries({sprzedawca:'Sprzedawca',kontakt:'Kontakt',regulamin:'Regulamin sklepu',prywatnosc:'Polityka prywatności',prawaKonsumenta:'Prawa konsumenta'})) {
   const value = oferta[key];
   const plain = ['sprzedawca','kontakt'].includes(key);
